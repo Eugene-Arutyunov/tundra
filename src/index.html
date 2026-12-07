@@ -8,45 +8,17 @@ pageDesc = 'Фильм Фёдора Овчинникова' %} {% block content 
 <div class="ids__wrapper L">
   <div class="title">
     <h1>147 дней в тундре</h1>
-    <p>Фильм Фёдора Овчинникова  ·  2026</p>
+    <p>Фильм Фёдора Овчинникова  ·  В кино с 8 апреля 2027</p>
   </div>
   <div class="video">
     <div class="video-nav"></div>
     <div class="video-player">
       <media-player
-        title="Фильм Фёдора Овчинникова  ·  2026"
+        title="Фильм Фёдора Овчинникова  ·  В кино с 8 апреля 2027"
         src="vimeo/1131793730"
         playsinline>
         <media-provider>
           <media-poster src="/assets/00.00.01.11_1.1.1.jpg"> </media-poster>
-        </media-provider>
-        <media-plyr-layout
-          controls='["play", "progress", "current-time", "mute+volume", "fullscreen"]'></media-plyr-layout>
-        <media-play-button class="ids-play" custom-icons>
-          <div slot="play-icon">▶</div>
-        </media-play-button>
-      </media-player>
-    </div>
-  </div>
-  <div class="ids__space XS"></div>
-</div>
-
-<div class="ids__wrapper">
-  <div class="ids__space XS"></div>
-  {% include "journal.html" %}
-  <div class="ids__space M"></div>
-</div>
-
-<div class="ids__wrapper L">
-  <div class="video">
-    <div class="video-nav"></div>
-    <div class="video-player">
-      <media-player
-        title="Фильм Фёдора Овчинникова  ·  2026"
-        src="vimeo/1154792584"
-        playsinline>
-        <media-provider>
-          <media-poster src="/assets/maxresdefault.jpg"> </media-poster>
         </media-provider>
         <media-plyr-layout
           controls='["play", "progress", "current-time", "mute+volume", "fullscreen"]'></media-plyr-layout>
@@ -79,24 +51,34 @@ pageDesc = 'Фильм Фёдора Овчинникова' %} {% block content 
 
     <p>
       Этот фильм — эксперимент соло-кинематографа и желание поделиться этим
-      опытом с вами. На этом сайте будут постепенно появляется новые материалы
-      и новости. Выход фильма запланирован на 2026 год.
+      опытом с вами. Смотрите в кино с 8 апреля 2027 года.
     </p>
 
     <p><em>Фёдор Овчинников</em></p>
   </div>
 </div>
-<div class="ids__wrapper">
+<div class="ids__wrapper L">
   <div class="ids__space L"></div>
-  <div class="circle">
-    <div class="circle-bg bg-pale"></div>
-    <div class="circle-bg bg-blue"></div>
-    <div class="circle-bg bg-red"></div>
-  </div>
+  <picture class="banner">
+    <source
+      media="(width < 768px)"
+      srcset="/assets/banner-mobile.jpg"
+      width="1200"
+      height="1419" />
+    <img
+      src="/assets/banner-desktop.jpg"
+      width="2240"
+      height="849"
+      alt="147 дней в тундре. Внутреннее путешествие. Фильм Фёдора Овчинникова. В кино с 8 апреля. 18+" />
+  </picture>
+  <div class="ids__space M"></div>
+  <p class="about-channel">
+    Следите за новостями в <a href="https://t.me/tundra147" target="_blank" rel="noopener">телеграм-канале фильма</a>
+  </p>
 </div>
 
 <footer class="footer">
-  <a href="mail@tundra147.com" target="_blank">mail@tundra147.com</a>
+  <a href="mailto:mail@tundra147.com" target="_blank">mail@tundra147.com</a>
 </footer>
 
 {% endblock %}

@@ -288,6 +288,25 @@
   }
 }
 
+.about-channel {
+  text-align: center;
+  font-size: 0.9em;
+
+  @media (width < 768px) {
+    font-size: 0.8em;
+  }
+}
+
+.banner {
+  display: block;
+
+  & img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
 .circle {
   position: relative;
   width: 15em;
